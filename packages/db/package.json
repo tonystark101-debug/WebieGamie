@@ -1,0 +1,20 @@
+{
+  "name": "@webiegamie/db",
+  "version": "1.0.0",
+  "description": "Database schemas and utilities for WebieGamie",
+  "private": true,
+  "author": "Tony Stark",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc -b"
+  },
+  "exports": {
+    "./client": "./src/index.ts"
+  },
+  "keywords": ["database", "prisma", "webiegamie"],
+  "dependencies": {
+    "@prisma/client": "^5.21.1",
+    "prisma": "^5.21.1",
+    "typescript": "^5.6.3"
+  }
+}

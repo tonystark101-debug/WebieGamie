@@ -1,0 +1,10 @@
+{
+  "name": "@webiegamie/typescript-config",
+  "version": "1.0.0",
+  "description": "TypeScript configuration for WebieGamie",
+  "private": true,
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}

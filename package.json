@@ -1,0 +1,35 @@
+{
+  "name": "webiegamie",
+  "version": "1.0.0",
+  "description": "WebieGamie - A revolutionary 2D metaverse gaming platform built with modern web technologies",
+  "private": true,
+  "author": "Tony Stark",
+  "license": "MIT",
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
+    "start": "turbo dev",
+    "test": "turbo test",
+    "clean": "turbo clean"
+  },
+  "devDependencies": {
+    "prettier": "^3.2.5",
+    "turbo": "^2.2.3",
+    "typescript": "5.5.4"
+  },
+  "packageManager": "pnpm@8.15.6",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "metaverse",
+    "gaming",
+    "2d",
+    "web3",
+    "react",
+    "nextjs",
+    "typescript"
+  ]
+}
